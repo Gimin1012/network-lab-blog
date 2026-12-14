@@ -1,0 +1,10 @@
+/.obsidian/
+/網工班lab.pdf
+/content/private/
+/content/drafts/
+/content/.obsidian/*
+!/content/.obsidian/app.json
+!/content/.obsidian/templates.json
+/public/
+/node_modules/
+/.quartz-cache/
