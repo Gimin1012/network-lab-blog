@@ -5,7 +5,7 @@ description: 從 Cisco 路由與交換、Linux 系統管理到 Kubernetes 與 VM
 
 [[articles/index|全部文章]]
 
-- [[wiki/networking|網路與負載平衡]] · Cisco IOS、OSPF、VLAN、HAProxy
-- [[wiki/linux|Linux 系統管理]] · Bash、SSH、DNS 與服務管理
-- [[wiki/kubernetes|Kubernetes]] · kubectl、叢集與工作負載
-- [[wiki/virtualization|虛擬化]] · VMware vSphere、ESXi、vMotion 與 HA
+- 網路與負載平衡 · Cisco IOS、OSPF、VLAN、HAProxy
+- Linux 系統管理 · Bash、SSH、DNS 與服務管理
+- Kubernetes · kubectl、叢集與工作負載
+- 虛擬化 · VMware vSphere、ESXi、vMotion 與 HA
