@@ -9,4 +9,6 @@ configuration:
     - '.obsidian/**'
     - 'drafts/**'
     - 'private/**'
+    - 'raw/**'
+    - 'wiki/**'
     - 'templates/**'
